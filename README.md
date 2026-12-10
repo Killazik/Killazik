@@ -1,4 +1,3 @@
-
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">KILLAZIK — GitHub profile banner</title>
   <desc id="desc">Monochrome developer banner with a bold KILLAZIK wordmark, subtle grid, terminal details and abstract geometric accents.</desc>
