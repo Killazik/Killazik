@@ -1,4 +1,5 @@
 <img src="./banner.svg?v=2" width="100%" alt="KILLAZIK">
+
 # Python Backend Developer in Progress
 
 I'm focused on Python backend development and building practical projects.
