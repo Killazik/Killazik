@@ -22,12 +22,12 @@ jobs:
 
       - name: Commit updated calendar
         run: |
-          if git diff --quiet -- assets/contributions.svg; then
+          git add assets/contributions.svg
+          if git diff --cached --quiet; then
             echo "Contribution calendar is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions.svg
           git commit -m "Update contribution calendar"
           git push
