@@ -7,9 +7,9 @@
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Killazik&bg_color=111214&color=e7e8eb&line=9ca3af&point=ffffff&area=true&hide_border=true"
+    src="./assets/contributions.svg"
     width="100%"
-    alt="GitHub Activity Graph"
+    alt="KILLAZIK GitHub Contribution Calendar"
   />
 </p>
 
